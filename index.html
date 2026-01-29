@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Accessible Interactive Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="addTabIndex()">
+
+<h1>Accessible Photo Gallery</h1>
+
+<div class="gallery">
+    <figure>
+        <img src="https://picsum.photos/id/1015/400/300"
+             alt="Mountain landscape"
+             onmouseover="showInfo(this)"
+             onmouseleave="resetInfo()"
+             onfocus="showInfo(this)"
+             onblur="resetInfo()">
+        <figcaption>Mountain</figcaption>
+    </figure>
+
+    <figure>
+        <img src="https://picsum.photos/id/1025/400/300"
+             alt="Dog portrait"
+             onmouseover="showInfo(this)"
+             onmouseleave="resetInfo()"
+             onfocus="showInfo(this)"
+             onblur="resetInfo()">
+        <figcaption>Dog</figcaption>
+    </figure>
+
+    <figure>
+        <img src="https://picsum.photos/id/1035/400/300"
+             alt="River flowing through forest"
+             onmouseover="showInfo(this)"
+             onmouseleave="resetInfo()"
+             onfocus="showInfo(this)"
+             onblur="resetInfo()">
+        <figcaption>River</figcaption>
+    </figure>
+
+    <figure>
+        <img src="https://picsum.photos/id/1045/400/300"
+             alt="Beach at sunset"
+             onmouseover="showInfo(this)"
+             onmouseleave="resetInfo()"
+             onfocus="showInfo(this)"
+             onblur="resetInfo()">
+        <figcaption>Beach</figcaption>
+    </figure>
+
+    <figure>
+        <img src="https://picsum.photos/id/1055/400/300"
+             alt="Snowy mountain peak"
+             onmouseover="showInfo(this)"
+             onmouseleave="resetInfo()"
+             onfocus="showInfo(this)"
+             onblur="resetInfo()">
+        <figcaption>Snow</figcaption>
+    </figure>
+
+    <figure>
+        <img src="https://picsum.photos/id/1065/400/300"
+             alt="Forest path in autumn"
+             onmouseover="showInfo(this)"
+             onmouseleave="resetInfo()"
+             onfocus="showInfo(this)"
+             onblur="resetInfo()">
+        <figcaption>Forest</figcaption>
+    </figure>
+</div>
+
+<p id="info">Hover or focus on an image to see its description.</p>
+
+<script src="script.js"></script>
+</body>
+</html>
